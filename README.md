@@ -8,7 +8,7 @@
 
 Sistema para pedir, rastrear y auditar los documentos que los proveedores deben mantener al día por la norma **SAGRILAFT** (Colombia), y para avisar de contratos por vencer. Funciona solo con Google Workspace: Sheets, Gmail, Drive y Calendar, conectados con Apps Script. Sin Zapier, Make ni APIs de pago.
 
-Lo construí por iniciativa propia en mis prácticas profesionales en un área de compras. Este repositorio tiene el código con una configuración de ejemplo: no incluye datos de la empresa, de sus proveedores ni de su personal.
+Lo construí por iniciativa propia mientras trabajaba en un área de compras. Este repositorio tiene el código con una configuración de ejemplo: no incluye datos de la empresa, de sus proveedores ni de su personal.
 
 ## Qué hace
 
@@ -63,7 +63,7 @@ src/ (Apps Script vinculado a la hoja)
 2. Completa `Config.gs` con tus correos, los IDs de Drive del formulario y de la firma, y la lista de documentos.
 3. Recarga la hoja y usa el menú **🚀 Control Proveedores → ⚙️ Instalación**:
    1. Crear Tabla Control y Bitácora.
-   2. Programar envío diario.
+   2. Programar envío diario (revisa cada día a las 7:00 a. m., pero solo envía martes y viernes).
    3. Programar detección de casos sin seguimiento.
 4. Acepta los permisos que pide Google (Sheets, Gmail, Drive y Calendar).
 

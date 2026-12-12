@@ -8,7 +8,7 @@
 
 A system to request, track and audit the documents suppliers must keep up to date under **SAGRILAFT**, Colombia's anti-money-laundering framework, and to flag contracts about to expire. It runs entirely on Google Workspace: Sheets, Gmail, Drive and Calendar, wired together with Apps Script. No Zapier, no Make, no paid APIs.
 
-I built it on my own initiative during my professional internship in a procurement team. This repository holds the code with a sample configuration: it contains no data about the company, its suppliers or its staff.
+I built it on my own initiative while working in a procurement team. This repository holds the code with a sample configuration: it contains no data about the company, its suppliers or its staff.
 
 ## What it does
 
@@ -63,7 +63,7 @@ src/ (Apps Script bound to the sheet)
 2. Fill in `Config.gs` with your emails, the Drive IDs of the form and signature, and the document list.
 3. Reload the sheet and use **🚀 Control Proveedores → ⚙️ Instalación**:
    1. Create the control table and audit log.
-   2. Schedule the daily run.
+   2. Schedule the daily run (it checks every day at 7:00 a.m. but only sends on Tuesdays and Fridays).
    3. Schedule stalled-case detection.
 4. Accept the permissions Google asks for (Sheets, Gmail, Drive and Calendar).
 
